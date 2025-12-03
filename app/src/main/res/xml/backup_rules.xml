@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="create_new_expense">Create new expense</string>
+    <string name="backup_description">Backup and restore SmartSpend data</string>
+</resources>
